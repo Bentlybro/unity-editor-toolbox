@@ -29,6 +29,67 @@ Editor window for intelligently placing trees across terrain with spacing contro
 - Quick presets: Light Forest, Dense Forest, JUNGLE
 - One-click fill or clear entire terrain
 
+### Terrain to Mesh Converter (`TerrainToMesh/TerrainToMeshConverter.cs`)
+Convert Unity terrain to optimized static meshes for better performance.
+
+- Access via `Tools > Terrain to Mesh Converter`
+- Adjustable resolution (32-2048 vertices)
+- Optional mesh collider generation
+- Material preservation (beta)
+- Perfect for mobile optimization or final builds
+- Automatic mesh saving and GameObject creation
+
+### Unused Asset Finder (`UnusedAssets/UnusedAssetFinder.cs`)
+Scan project for unused assets and missing references to keep projects clean.
+
+- Access via `Tools > Unused Asset Finder`
+- Find unused textures, materials, prefabs, models, audio files
+- Detect missing references in prefabs
+- Calculate disk space savings
+- Export results to text file
+- Safe delete with confirmation dialogs
+- Customizable asset type filters
+
+### Prop Scatter Tool (`PropScatter/PropScatterTool.cs`)
+Scatter props (rocks, debris, foliage) naturally across terrain or mesh surfaces.
+
+- Access via `Tools > Prop Scatter Tool`
+- Works with terrain and custom meshes
+- Multiple prop prefabs with random selection
+- Configurable density (1-5000 props)
+- Scatter radius and center position controls
+- Scale variation (uniform or per-axis)
+- Surface normal alignment with offset control
+- Slope filtering and physics collision detection
+- Quick presets: Light Scatter, Dense Scatter, MAXIMUM
+
+### Snap to Surface (`SnapToSurface/SnapToSurfaceTool.cs`)
+Quickly snap selected objects to terrain or mesh surfaces below them.
+
+- Access via `Tools > Snap to Surface`
+- Keyboard shortcut: Select objects and press 'S'
+- Snap to terrain or mesh colliders
+- Optional surface normal alignment
+- Random Y rotation with range control
+- Configurable vertical offset
+- Layer mask filtering
+- Batch process multiple objects
+- Undo-friendly
+- Quick action buttons for common operations
+
+### Texture Batch Processor (`TextureBatch/TextureBatchProcessor.cs`)
+Batch process texture import settings for multiple textures at once.
+
+- Access via `Tools > Texture Batch Processor`
+- Process selected textures or scan entire folders
+- Change import settings (type, sRGB, alpha, mipmaps, etc.)
+- Resize textures (set max import size)
+- Adjust compression quality
+- Change texture format
+- Progress bars for large batches
+- Full undo support
+- Safety warnings and confirmations
+
 ## Installation
 
 1. Clone or download this repository
